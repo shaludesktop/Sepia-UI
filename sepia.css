@@ -1,0 +1,150 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.header{
+      display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+    background-color: black;
+
+}
+.navb{
+    background-color: #c6c9c9;
+    color: #070707;
+    border: none;
+    padding: 0.5em 1em;
+    cursor: pointer;
+    
+   
+
+}
+ul{
+    display: flex;
+    gap: 18px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    align-items: end;
+}
+a{
+    font-size: 14px;
+    color: #d6dde3;
+    opacity: 85;
+}
+.search{
+    display: flex;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    padding: 5px;
+}
+.search-input{
+    border: none;
+    padding: 8px 10px;
+    font-size: 16px;
+    outline: none;
+    flex-grow: 1;
+}
+.search button{
+    background-color: #070707;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0,3 ease;
+}
+.logo{
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: wavy;
+    color: #fff;
+    font-style: oblique
+
+}
+.sepia{
+    color: #0a0f12;
+    font-size: 2.4rem;
+   margin-top: 1px;
+   margin-right: 100px;
+   margin-bottom: 60px;
+   width: min(1020px ,92%);
+     
+    
+}
+.sepia h4{
+    font-size: 1rem;
+    color: #0a0f12;
+    font-style:italic;
+}
+.sepia p{
+    font-style: oblique;
+    font-size:medium ;
+}
+.btn{
+    background-color: aquamarine;
+    padding: 0.5em 1rem;
+    border: none;
+    cursor: pointer;
+    font-size: medium;
+    font-style: oblique;
+    
+    
+    
+    
+}
+.bts{
+    color: #0a0f12;
+    background-color: transparent;
+   padding: 0.5em 1em;
+   cursor: pointer;
+   margin: 1rem;
+   font-style: oblique;
+}
+.main{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('white.webp');
+    height: 100%;
+     image-resolution: unset;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+}
+.bottom{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap: 20px;
+    text-align: center;
+    background-color: black;
+    width: 91%;
+    background: linear-gradient(180deg, #0b1014, #0a0f12);
+    padding: 48px 68px;
+    border-top: 1px solid;
+    border-bottom: 1px solid;
+}
+.bottom-part{
+    margin: auto;
+    padding: auto;
+    background-color: #e8e3e3;
+    opacity: 0.5;
+}
+.part h1{
+    font-size: 48px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 6px
+}
+.part p{
+    display: inline-block;
+
+    font-size: 13px;
+    color: white;
+    
+}
